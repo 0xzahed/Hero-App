@@ -1,6 +1,6 @@
 [
   {
-    "image": "/src/assets/Images/Facebook.webp",
+    "image": "/Images/Facebook.webp",
     "title": "Facebook",
     "companyName": "Meta Platforms, Inc.",
     "id": 1,
@@ -18,7 +18,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/Instagram.webp",
+    "image": "/Images/Instagram.webp",
     "title": "Instagram",
     "companyName": "Meta Platforms, Inc.",
     "id": 2,
@@ -36,7 +36,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/whatsapp.jpeg",
+    "image": "/Images/whatsapp.jpeg",
     "title": "WhatsApp Messenger",
     "companyName": "Meta Platforms, Inc.",
     "id": 3,
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/x.png",
+    "image": "/Images/x.png",
     "title": "X (Twitter)",
     "companyName": "X Corp.",
     "id": 4,
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/youtube.png",
+    "image": "/Images/youtube.png",
     "title": "YouTube",
     "companyName": "Google LLC",
     "id": 5,
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/telegram.webp",
+    "image": "/Images/telegram.webp",
     "title": "Telegram",
     "companyName": "Telegram FZ-LLC",
     "id": 6,
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/tiktok.webp",
+    "image": "/Images/tiktok.webp",
     "title": "TikTok",
     "companyName": "ByteDance",
     "id": 7,
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/snapchat.webp",
+    "image": "/Images/snapchat.webp",
     "title": "Snapchat",
     "companyName": "Snap Inc.",
     "id": 8,
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/reddit.webp",
+    "image": "/Images/reddit.webp",
     "title": "Reddit",
     "companyName": "Reddit Inc.",
     "id": 9,
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/discord.png",
+    "image": "/Images/discord.png",
     "title": "Discord",
     "companyName": "Discord Inc.",
     "id": 10,
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/github.jpeg",
+    "image": "/Images/github.jpeg",
     "title": "GitHub",
     "companyName": "GitHub, Inc.",
     "id": 11,
@@ -198,7 +198,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/linkedin.png",
+    "image": "/Images/linkedin.png",
     "title": "LinkedIn",
     "companyName": "LinkedIn Corporation",
     "id": 12,
@@ -216,7 +216,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/pintarest.webp",
+    "image": "/Images/pintarest.webp",
     "title": "Pinterest",
     "companyName": "Pinterest, Inc.",
     "id": 13,
@@ -234,7 +234,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/mimo.png",
+    "image": "/Images/mimo.png",
     "title": "Mimo",
     "companyName": "Mimohello GmbH",
     "id": 14,
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/notion.png",
+    "image": "/Images/notion.png",
     "title": "Notion",
     "companyName": "Notion Labs Inc.",
     "id": 15,
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/medium.png",
+    "image": "/Images/medium.png",
     "title": "Medium",
     "companyName": "A Medium Corporation",
     "id": 16,
@@ -288,7 +288,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/udamy.png",
+    "image": "/Images/udamy.png",
     "title": "Udemy",
     "companyName": "Udemy, Inc.",
     "id": 17,
@@ -306,7 +306,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/canva.jpeg",
+    "image": "/Images/canva.jpeg",
     "title": "Canva",
     "companyName": "Canva",
     "id": 18,
@@ -324,7 +324,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/spotify.webp",
+    "image": "/Images/spotify.webp",
     "title": "Spotify",
     "companyName": "Spotify AB",
     "id": 19,
@@ -342,7 +342,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/netflix.webp",
+    "image": "/Images/netflix.webp",
     "title": "Netflix",
     "companyName": "Netflix, Inc.",
     "id": 20,
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/slack.png",
+    "image": "/Images/slack.png",
     "title": "Slack",
     "companyName": "Slack Technologies LLC",
     "id": 21,
@@ -378,7 +378,7 @@
     ]
   },
   {
-   "image": "/src/assets/Images/asphalt9.jpeg",
+   "image": "/Images/asphalt9.jpeg",
     "title": "Asphalt 9: Legends",
     "companyName": "Gameloft SE",
     "id": 22,
@@ -396,7 +396,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/clash-royale.jpeg",
+    "image": "/Images/clash-royale.jpeg",
     "title": "Clash Royale",
     "companyName": "Supercell",
     "id": 23,
@@ -414,7 +414,7 @@
     ]
   },
   {
-   "image": "/src/assets/Images/pokemon.jpeg",
+   "image": "/Images/pokemon.jpeg",
     "title": "Pokémon GO",
     "companyName": "Niantic, Inc.",
     "id": 24,
@@ -432,7 +432,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/massanger.webp",
+    "image": "/Images/massanger.webp",
     "title": "Messenger",
     "companyName": "Meta Platforms, Inc.",
     "id": 25,
@@ -450,7 +450,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/tg-x.jpeg",
+    "image": "/Images/tg-x.jpeg",
     "title": "Telegram X",
     "companyName": "Telegram FZ-LLC",
     "id": 26,
@@ -468,7 +468,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/spotify-lite.webp",
+    "image": "/Images/spotify-lite.webp",
     "title": "Spotify Lite",
     "companyName": "Spotify AB",
     "id": 27,
@@ -486,7 +486,7 @@
     ]
   },
   {
-    "image": "/src/assets/Images/Threads.png",
+    "image": "/Images/Threads.png",
     "title": "Threads",
     "companyName": "Meta Platforms, Inc.",
     "id": 28,
