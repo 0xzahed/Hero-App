@@ -1,0 +1,506 @@
+[
+  {
+    "image": "/src/assets/Images/Facebook.webp",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 1,
+    "description": "Connect with friends, share updates, and join communities.",
+    "size": 250,
+    "reviews": 120000000,
+    "ratingAvg": 4.5,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 87000000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/Instagram.webp",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 2,
+    "description": "Share photos, reels, and connect with creators worldwide.",
+    "size": 220,
+    "reviews": 110700000,
+    "ratingAvg": 4.6,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2500000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 15000000 },
+      { "name": "5 star", "count": 85000000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/whatsapp.jpeg",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 3,
+    "description": "Private messaging, voice, and video calling app.",
+    "size": 60,
+    "reviews": 165000000,
+    "ratingAvg": 4.8,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 1800000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 137000000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/x.png",
+    "title": "X (Twitter)",
+    "companyName": "X Corp.",
+    "id": 4,
+    "description": "Join public conversations and share your thoughts.",
+    "size": 180,
+    "reviews": 79000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 1500000 },
+      { "name": "3 star", "count": 6000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 59500000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/youtube.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "Watch and share videos from creators around the world.",
+    "size": 200,
+    "reviews": 150000000,
+    "ratingAvg": 4.7,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 4000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 15000000 },
+      { "name": "5 star", "count": 122000000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/telegram.webp",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 6,
+    "description": "Fast, secure messaging with privacy features.",
+    "size": 70,
+    "reviews": 15450000,
+    "ratingAvg": 4.7,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 12100000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/tiktok.webp",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "id": 7,
+    "description": "Create and discover short videos that entertain and inspire.",
+    "size": 150,
+    "reviews": 90000000,
+    "ratingAvg": 4.6,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2500000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 15000000 },
+      { "name": "5 star", "count": 66500000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/snapchat.webp",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 8,
+    "description": "Share quick photos, messages, and stories with friends.",
+    "size": 110,
+    "reviews": 50000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 8000000 },
+      { "name": "5 star", "count": 37300000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/reddit.webp",
+    "title": "Reddit",
+    "companyName": "Reddit Inc.",
+    "id": 9,
+    "description": "Dive into conversations, memes, and communities.",
+    "size": 85,
+    "reviews": 9000000,
+    "ratingAvg": 4.6,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 6650000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/discord.png",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 10,
+    "description": "Chat, voice, and video for communities and gamers.",
+    "size": 120,
+    "reviews": 12000000,
+    "ratingAvg": 4.7,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 9300000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/github.jpeg",
+    "title": "GitHub",
+    "companyName": "GitHub, Inc.",
+    "id": 11,
+    "description": "Collaborate on code and manage software projects.",
+    "size": 40,
+    "reviews": 502000,
+    "ratingAvg": 4.8,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 435000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/linkedin.png",
+    "title": "LinkedIn",
+    "companyName": "LinkedIn Corporation",
+    "id": 12,
+    "description": "Professional networking and career development.",
+    "size": 80,
+    "reviews": 795000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 575000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/pintarest.webp",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 13,
+    "description": "Discover ideas and inspiration for your projects.",
+    "size": 70,
+    "reviews": 605000,
+    "ratingAvg": 4.6,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 465000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/mimo.png",
+    "title": "Mimo",
+    "companyName": "Mimohello GmbH",
+    "id": 14,
+    "description": "Learn coding, programming, and web development.",
+    "size": 50,
+    "reviews": 150000,
+    "ratingAvg": 4.6,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 118000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/notion.png",
+    "title": "Notion",
+    "companyName": "Notion Labs Inc.",
+    "id": 15,
+    "description": "All-in-one workspace for notes, tasks, and projects.",
+    "size": 75,
+    "reviews": 252000,
+    "ratingAvg": 4.6,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 185000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/medium.png",
+    "title": "Medium",
+    "companyName": "A Medium Corporation",
+    "id": 16,
+    "description": "Read, write, and share ideas and stories online.",
+    "size": 60,
+    "reviews": 198000,
+    "ratingAvg": 4.6,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 141000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/udamy.png",
+    "title": "Udemy",
+    "companyName": "Udemy, Inc.",
+    "id": 17,
+    "description": "Learn online with courses on programming, design, and more.",
+    "size": 90,
+    "reviews": 500000,
+    "ratingAvg": 4.7,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 385000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/canva.jpeg",
+    "title": "Canva",
+    "companyName": "Canva",
+    "id": 18,
+    "description": "Design anything from social posts to presentations.",
+    "size": 80,
+    "reviews": 402000,
+    "ratingAvg": 4.7,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 319000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/spotify.webp",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 19,
+    "description": "Stream music and podcasts from artists around the world.",
+    "size": 110,
+    "reviews": 120000000,
+    "ratingAvg": 4.8,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 103000000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/netflix.webp",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 20,
+    "description": "Watch TV shows, movies, and documentaries anytime.",
+    "size": 150,
+    "reviews": 90000000,
+    "ratingAvg": 4.7,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 12000000 },
+      { "name": "5 star", "count": 72500000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/slack.png",
+    "title": "Slack",
+    "companyName": "Slack Technologies LLC",
+    "id": 21,
+    "description": "Messaging app for business communication and collaboration.",
+    "size": 95,
+    "reviews": 300000,
+    "ratingAvg": 4.5,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 210000 }
+    ]
+  },
+  {
+   "image": "/src/assets/Images/asphalt9.jpeg",
+    "title": "Asphalt 9: Legends",
+    "companyName": "Gameloft SE",
+    "id": 22,
+    "description": "Race in stunning cars across real-world locations.",
+    "size": 2200,
+    "reviews": 10850000,
+    "ratingAvg": 4.8,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 50000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 9700000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/clash-royale.jpeg",
+    "title": "Clash Royale",
+    "companyName": "Supercell",
+    "id": 23,
+    "description": "Real-time strategy battles using collectible cards.",
+    "size": 200,
+    "reviews": 30000000,
+    "ratingAvg": 4.6,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 22300000 }
+    ]
+  },
+  {
+   "image": "/src/assets/Images/pokemon.jpeg",
+    "title": "Pokémon GO",
+    "companyName": "Niantic, Inc.",
+    "id": 24,
+    "description": "Explore the real world to catch Pokémon and battle trainers.",
+    "size": 120,
+    "reviews": 45000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 8000000 },
+      { "name": "5 star", "count": 33500000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/massanger.webp",
+    "title": "Messenger",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 25,
+    "description": "Instant messaging with video calls and reactions.",
+    "size": 70,
+    "reviews": 91000000,
+    "ratingAvg": 4.7,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 12000000 },
+      { "name": "5 star", "count": 74800000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/tg-x.jpeg",
+    "title": "Telegram X",
+    "companyName": "Telegram FZ-LLC",
+    "id": 26,
+    "description": "Alternative Telegram client with experimental features.",
+    "size": 55,
+    "reviews": 600000,
+    "ratingAvg": 4.7,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 465000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/spotify-lite.webp",
+    "title": "Spotify Lite",
+    "companyName": "Spotify AB",
+    "id": 27,
+    "description": "Lightweight Spotify for slower networks and low storage.",
+    "size": 15,
+    "reviews": 2020000,
+    "ratingAvg": 4.6,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 1470000 }
+    ]
+  },
+  {
+    "image": "/src/assets/Images/Threads.png",
+    "title": "Threads",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 28,
+    "description": "A text-based conversation app for quick sharing and replies.",
+    "size": 60,
+    "reviews": 1300000,
+    "ratingAvg": 4.4,
+    "downloads": 300000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 820000 }
+    ]
+  }
+]
