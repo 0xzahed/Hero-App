@@ -10,7 +10,7 @@ const Home = () => {
     return (
         <div>
           <Banner appData={appData}></Banner> 
-          {/* <TrendingApp appData={appData}></TrendingApp> */}
+          <TrendingApp appData={appData}></TrendingApp>
           {/* <Apps appData={appData}></Apps> */}
         </div>
     );
