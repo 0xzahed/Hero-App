@@ -1,6 +1,7 @@
 import React from "react";
 import downloadLogo from "../../assets/AppImage/icon-downloads.png";
 import rating from "../../assets/AppImage/icon-ratings.png";
+import { Link, NavLink } from "react-router-dom";
 const TrendingApp = ({ appData }) => {
   console.log(appData);
   const formatDownloads = (num) => {
@@ -19,8 +20,10 @@ const TrendingApp = ({ appData }) => {
       <p className="text-xl font-normal text-[#627382] mt-4 mb-10">
         Explore All Trending Apps on the Market developed by us
       </p>
-      <div className="grid grid-cols-4 justify-center gap-6 mx-auto">
+      
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-center gap-6 mx-auto">
         {appData.slice(0, 8).map((app) => (
+          <Link to={`/appdetails/${app.id}`}>
           <div
             key={app.id}
             className="card bg-base-100 shadow-sm h-[435px] w-[348px]"
@@ -46,8 +49,15 @@ const TrendingApp = ({ appData }) => {
               </div>
             </div>
           </div>
+          </Link>
         ))}
       </div>
+
+      <div className="navbar-end space-x-2 lg:pr-20 md:pr-20 pr-10">
+                <NavLink to={'/app'} className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-6 rounded-lg text-white">
+                  Show All
+                </NavLink>
+              </div>
     </div>
   );
 };

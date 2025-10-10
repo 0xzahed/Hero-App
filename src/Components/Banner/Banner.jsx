@@ -1,11 +1,17 @@
 import React from "react";
-import GooglePlay from '../../assets/AppImage/Playstore.png'
-import AppStore from '../../assets/AppImage/Appstore.png'
-import Hero from '../../assets/AppImage/hero.png'
+import GooglePlay from "../../assets/AppImage/Playstore.png";
+import AppStore from "../../assets/AppImage/Appstore.png";
+import Hero from "../../assets/AppImage/hero.png";
 
 const Banner = ({ appData = [] }) => {
-  const totalDownloads = appData.reduce((acc, app) => acc + (app.downloads || 0), 0);
-  const totalReviews = appData.reduce((acc, app) => acc + (app.reviews || 0), 0);
+  const totalDownloads = appData.reduce(
+    (acc, app) => acc + (app.downloads || 0),
+    0
+  );
+  const totalReviews = appData.reduce(
+    (acc, app) => acc + (app.reviews || 0),
+    0
+  );
   const formatNumber = (num) => {
     if (!num) return "0";
     if (num >= 1000000000) return (num / 1000000000).toFixed(1) + "B";
@@ -30,17 +36,26 @@ const Banner = ({ appData = [] }) => {
         ideas into digital experiences that truly make an impact.
       </p>
       <div className="flex flex-col sm:flex-row justify-center items-center gap-5 my-10">
-        <button className="flex justify-center items-center gap-3 px-6 py-3 border border-gray-200 shadow rounded-lg hover:shadow-md transition">
+        <button
+          onClick={() =>
+            window.open("https://play.google.com/store/games?hl=en", "_blank")
+          }
+          className="flex justify-center items-center gap-3 px-6 py-3 border border-gray-200 shadow rounded-lg hover:shadow-md transition"
+        >
           <img src={GooglePlay} alt="Google Play" className="w-5 h-5" />
           Google Play
         </button>
-        <button className="flex justify-center items-center gap-3 py-3 px-6 border border-gray-200 shadow rounded-lg hover:shadow-md transition">
+
+        <button
+          onClick={() => window.open("https://www.apple.com/store", "_blank")}
+          className="flex justify-center items-center gap-3 py-3 px-6 border border-gray-200 shadow rounded-lg hover:shadow-md transition"
+        >
           <img src={AppStore} alt="AppStore" className="w-5 h-5" />
           App Store
         </button>
       </div>
 
-      <img src={Hero} alt="Hero" />
+      <img className="w-120 lg:w-fit md:w-fit" src={Hero} alt="Hero" />
 
       {/* info Section */}
       <div className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] w-full min-h-[410px] flex flex-col justify-center items-center text-white px-4">

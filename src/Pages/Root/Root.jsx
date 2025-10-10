@@ -9,7 +9,7 @@ const Root = () => {
         <div className='inter'>
             <NavBar></NavBar>
             <Outlet></Outlet>
-            {/* <Footer></Footer> */}
+            <Footer></Footer>
         </div>
     );
 };

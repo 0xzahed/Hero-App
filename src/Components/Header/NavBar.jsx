@@ -1,21 +1,51 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
 import Logo from "../../assets/AppImage/logo.png";
 import GithubLogo from "../../assets/Images/GithubLogo.png";
 const NavBar = () => {
   const links = (
-    <>
-      <Link to={"/"}>
-        <li className="menu menu-horizontal px-1">Home</li>
-      </Link>
-      <Link to={"/app"}>
-        <li className="menu menu-horizontal px-1">Apps</li>
-      </Link>
-      <Link to={"/about"}>
-        <li className="menu menu-horizontal px-1">About</li>
-      </Link>
-    </>
-  );
+  <>
+    <NavLink to={"/"}>
+      {({ isActive }) => (
+        <li
+          className={`menu menu-horizontal px-1 font-semibold transition-all duration-300 ${
+            isActive
+              ? "bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent underline underline-offset-4 decoration-[#632EE3]"
+              : "text-gray-500"
+          }`}
+        >
+          Home
+        </li>
+      )}
+    </NavLink>
+    <NavLink to={"/app"}>
+      {({ isActive }) => (
+        <li
+          className={`menu menu-horizontal px-1 font-semibold transition-all duration-300 ${
+            isActive
+              ? "bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent underline underline-offset-4 decoration-[#632EE3] "
+              : "text-gray-500"
+          }`}
+        >
+          Apps
+        </li>
+      )}
+    </NavLink>
+    <NavLink to={"/installed"}>
+      {({ isActive }) => (
+        <li
+          className={`menu menu-horizontal px-1 font-semibold transition-all duration-300 ${
+            isActive
+              ? "bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent underline underline-offset-4 decoration-[#632EE3]"
+              : "text-gray-500"
+          }`}
+        >
+          Installation
+        </li>
+      )}
+    </NavLink>
+  </>
+);
   const handleContributeClick = () => {
     window.open('https://github.com/0xzahed');
   };
@@ -48,7 +78,7 @@ const NavBar = () => {
               {links}
             </ul>
           </div>
-          <span className="flex justify-center items-center">
+          <span className="flex justify-center items-center lg:pl-20 md:pl-20 pl-10">
             <img className="h-10 w-10" src={Logo} alt="" />
             HERO.IO
           </span>
@@ -56,7 +86,7 @@ const NavBar = () => {
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
-        <div className="navbar-end space-x-2">
+        <div className="navbar-end space-x-2 lg:pr-20 md:pr-20 pr-10">
           <button onClick={handleContributeClick} className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-6 rounded-lg text-white">
             <img src={GithubLogo} alt="" />
             Contribute
