@@ -53,7 +53,7 @@ const TrendingApp = ({ appData }) => {
         ))}
       </div>
 
-      <div className="navbar-end space-x-2 lg:pr-20 md:pr-20 pr-10">
+      <div className=" p-10  ">
                 <NavLink to={'/app'} className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-6 rounded-lg text-white">
                   Show All
                 </NavLink>
