@@ -1,10 +1,14 @@
 import React, { useState, useMemo } from "react";
-import { Link, useLoaderData } from "react-router-dom";
+import { Link, useLoaderData, useNavigate } from "react-router-dom";
 import downloadLogo from "../../assets/AppImage/icon-downloads.png";
 import rating from "../../assets/AppImage/icon-ratings.png";
+import Loading from "../../Components/Loading/Loading";
+
 const AllApp = () => {
   const appData = useLoaderData();
+  const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
   console.log(appData);
   const formatDownloads = (num) => {
     if (num >= 1000000) {
@@ -16,7 +20,7 @@ const AllApp = () => {
     }
   };
 
-  // Filter apps based on search term
+  // Filter apps for search
   const filteredApps = useMemo(() => {
     if (!searchTerm.trim()) return appData;
     return appData.filter(app => 
@@ -24,6 +28,16 @@ const AllApp = () => {
       app.companyName.toLowerCase().includes(searchTerm.toLowerCase())
     );
   }, [appData, searchTerm]);
+
+
+  const handleClick = (e, appId) => {
+    e.preventDefault();
+    setIsLoading(true);
+    setTimeout(() => {
+      setIsLoading(false);
+      navigate(`/appdetails/${appId}`); 
+    }, 500); 
+  };
 
   return (
     <div className="w-11/12 flex flex-col justify-center items-center mx-auto mt-20">
@@ -66,7 +80,10 @@ const AllApp = () => {
       {filteredApps.length > 0 ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-center gap-6 mx-auto">
           {filteredApps.map((app) => (
-          <Link to={`/appdetails/${app.id}`}>
+          <Link 
+            to={`/appdetails/${app.id}`}
+            onClick={(e) => handleClick(e, app.id)}
+          >
             <div
               key={app.id}
               className="card bg-base-100 shadow-sm h-[435px] w-[348px]"
@@ -116,6 +133,7 @@ const AllApp = () => {
           </div>
         </div>
       )}
+      {isLoading && <Loading />}
     </div>
   );
 };

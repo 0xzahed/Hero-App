@@ -58,7 +58,7 @@ const Banner = ({ appData = [] }) => {
       <img className="w-120 lg:w-fit md:w-fit" src={Hero} alt="Hero" />
 
       {/* info Section */}
-      <div className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] w-full min-h-[410px] flex flex-col justify-center items-center text-white px-4">
+      <div className="p-5 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] w-full min-h-[410px] flex flex-col justify-center items-center text-white px-4">
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 text-center">
           Trusted By Millions, Built For You
         </h1>
@@ -75,7 +75,7 @@ const Banner = ({ appData = [] }) => {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold">
               {formatNumber(totalReviews)}
             </h1>
-            <p className="text-xs opacity-70 mt-1">46% More Than Last Month</p>
+            <p className="text-xs opacity-70 mt-1">46% MoreThan Last Month</p>
           </div>
           <div>
             <p className="text-sm opacity-80 uppercase mb-2">Active Apps</p>
@@ -91,3 +91,4 @@ const Banner = ({ appData = [] }) => {
 };
 
 export default Banner;
+ 

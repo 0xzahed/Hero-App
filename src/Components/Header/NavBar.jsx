@@ -1,11 +1,24 @@
-import React from "react";
-import { Link, NavLink } from "react-router";
+import React, { useState } from "react";
+import { Link, NavLink, useNavigate } from "react-router";
 import Logo from "../../assets/AppImage/logo.png";
 import GithubLogo from "../../assets/Images/GithubLogo.png";
+import Loading from "../Loading/Loading";
 const NavBar = () => {
+  const navigate = useNavigate();
+  const [isLoading, setIsLoading] = useState(false);
+
+  const handleNavClick = (e, path) => {
+    e.preventDefault(); 
+    setIsLoading(true);
+    setTimeout(() => {
+      setIsLoading(false);
+      navigate(path); 
+    }, 500);
+  };
+
   const links = (
   <>
-    <NavLink to={"/"}>
+    <NavLink to={"/"} onClick={(e) => handleNavClick(e, "/")}>
       {({ isActive }) => (
         <li
           className={`menu menu-horizontal px-1 font-semibold transition-all duration-300 ${
@@ -18,7 +31,7 @@ const NavBar = () => {
         </li>
       )}
     </NavLink>
-    <NavLink to={"/app"}>
+    <NavLink to={"/app"} onClick={(e) => handleNavClick(e, "/app")}>
       {({ isActive }) => (
         <li
           className={`menu menu-horizontal px-1 font-semibold transition-all duration-300 ${
@@ -31,7 +44,7 @@ const NavBar = () => {
         </li>
       )}
     </NavLink>
-    <NavLink to={"/installed"}>
+    <NavLink to={"/installed"} onClick={(e) => handleNavClick(e, "/installed")}>
       {({ isActive }) => (
         <li
           className={`menu menu-horizontal px-1 font-semibold transition-all duration-300 ${
@@ -93,6 +106,9 @@ const NavBar = () => {
           </button>
         </div>
       </div>
+      
+      {/* Loading */}
+      {isLoading && <Loading />}
     </div>
   );
 };

@@ -3,10 +3,12 @@ import { Link } from 'react-router-dom';
 import Swal from 'sweetalert2';
 import downloadLogo from "../../assets/AppImage/icon-downloads.png";
 import rating from "../../assets/AppImage/icon-ratings.png";
+import Loading from "../../Components/Loading/Loading";
 
 const Installed = () => {
     const [installedApps, setInstalledApps] = useState([]);
     const [sortBy, setSortBy] = useState('recent');
+    const [isLoading, setIsLoading] = useState(false);
 
     useEffect(() => {
         const apps = JSON.parse(localStorage.getItem('installedApps') || '[]');
@@ -19,7 +21,6 @@ const Installed = () => {
         return num.toString();
     };
 
-    // ✅ Direct uninstall with toast (no confirm dialog)
     const handleUninstall = (appId, appTitle) => {
         const updatedApps = installedApps.filter(app => app.id !== appId);
         localStorage.setItem('installedApps', JSON.stringify(updatedApps));
@@ -49,8 +50,15 @@ const Installed = () => {
         }
     };
 
+    const handleLinkClick = (url) => {
+        setIsLoading(true);
+        setTimeout(() => {
+            window.location.href = url;
+        }, 500); 
+    };
+
     return (
-        <div className="w-11/12 flex flex-col justify-center items-center mx-auto mt-20">
+        <div className="w-11/12 flex flex-col justify-center items-center mx-auto m-20">
             <h1 className="font-bold text-5xl text-center">Your Installed Apps</h1>
             <p className="text-xl font-normal text-[#627382] mt-4 mb-10 text-center">
                 Explore All Trending Apps on the Market developed by us
@@ -84,19 +92,25 @@ const Installed = () => {
                                 key={app.id}
                                 className="flex items-center bg-white rounded-lg shadow-sm border border-gray-200 p-4 hover:shadow-md transition-shadow"
                             >
-                                <Link to={`/appdetails/${app.id}`} className="flex-shrink-0">
+                                <div 
+                                    className="flex-shrink-0 cursor-pointer"
+                                    onClick={() => handleLinkClick(`/appdetails/${app.id}`)}
+                                >
                                     <img
                                         className="w-16 h-16 rounded-lg object-cover"
                                         src={app.image}
                                         alt={app.title}
                                     />
-                                </Link>
+                                </div>
                                 <div className="flex-1 ml-4">
-                                    <Link to={`/appdetails/${app.id}`}>
+                                    <div 
+                                        className="cursor-pointer"
+                                        onClick={() => handleLinkClick(`/appdetails/${app.id}`)}
+                                    >
                                         <h2 className="text-lg font-semibold text-gray-900 hover:text-purple-600 transition-colors">
                                             {app.title}
                                         </h2>
-                                    </Link>
+                                    </div>
                                     <div className="flex items-center gap-4 mt-2">
                                         <div className="flex items-center gap-1 text-[#00D390]">
                                             <img src={downloadLogo} alt="Downloads" className="w-4 h-4" />
@@ -128,10 +142,18 @@ const Installed = () => {
                         <p className="text-gray-500 mb-6">
                             You haven't installed any apps yet. Browse our collection and install some apps!
                         </p>
-                        <Link to="/all-apps" className="btn btn-primary">Browse Apps</Link>
+                        <button 
+                            className="btn btn-primary"
+                            onClick={() => handleLinkClick('/app')}
+                        >
+                            Browse Apps
+                        </button>
                     </div>
                 </div>
             )}
+
+            
+            {isLoading && <Loading></Loading>}
         </div>
     );
 };
